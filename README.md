@@ -5,7 +5,7 @@
 
 ## Descripción
 
-**ArequipaRuta** es una aplicación de consola modular en C++ que modela la red de transporte público urbano de Arequipa Metropolitana mediante un grafo no dirigido y ponderado. Permite calcular y comparar automáticamente la mejor ruta entre dos paraderos según dos criterios:
+**ArequipaRuta** es una aplicación de consola modular en C++ que modela la red de transporte público urbano de Arequipa mediante un grafo no dirigido y ponderado. Permite calcular y comparar automáticamente la mejor ruta entre dos paraderos según dos criterios:
 
 1. **Menor cantidad de tramos / transbordos:** implementado desde cero con **BFS** (*Breadth-First Search*) en O(V + E).
 2. **Menor tiempo estimado de viaje (minutos):** implementado desde cero con **Dijkstra** (estrategia Voraz / *Greedy* con *min-heap*) en O((V + E) V).
