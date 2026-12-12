@@ -1,0 +1,84 @@
+Origen	Destino	Minutos
+Plaza de Armas (Cercado)	Puente Grau (Cercado)	5
+Plaza de Armas (Cercado)	Av. Goyeneche (Cercado)	6
+Plaza de Armas (Cercado)	Estadio Melgar (Cercado)	8
+Plaza de Armas (Cercado)	UNSA - Av. Independencia (Cercado)	10
+Plaza de Armas (Cercado)	Terminal Terrestre (Cercado)	18
+Plaza de Armas (Cercado)	Plataforma Avelino Caceres (JLByR)	26
+Plaza de Armas (Cercado)	Plaza de Paucarpata (Paucarpata)	35
+Puente Grau (Cercado)	Plaza de Yanahuara (Yanahuara)	5
+Puente Grau (Cercado)	Umacollo - Av. Emmel (Yanahuara)	6
+Puente Grau (Cercado)	Ovalo Quinones (Yanahuara)	8
+Puente Grau (Cercado)	Parque Roosevelt (Alto Selva Alegre)	10
+Plaza de Yanahuara (Yanahuara)	Av. Ejercito - Real Plaza (Cayma)	5
+Plaza de Yanahuara (Yanahuara)	Umacollo - Av. Emmel (Yanahuara)	4
+Ovalo Quinones (Yanahuara)	Av. Ejercito - Real Plaza (Cayma)	4
+Ovalo Quinones (Yanahuara)	Puente Fernandini (Sachaca)	11
+Umacollo - Av. Emmel (Yanahuara)	Puente Fernandini (Sachaca)	10
+Av. Ejercito - Real Plaza (Cayma)	Mall Plaza (Cayma)	5
+Av. Ejercito - Real Plaza (Cayma)	Plaza de Cayma (Cayma)	8
+Av. Ejercito - Real Plaza (Cayma)	Cono Norte (Cerro Colorado)	32
+Mall Plaza (Cayma)	Plaza de Cayma (Cayma)	5
+Mall Plaza (Cayma)	Zamacola (Cerro Colorado)	10
+Plaza de Cayma (Cayma)	Buenos Aires (Cayma)	9
+Plaza de Cayma (Cayma)	Parque Roosevelt (Alto Selva Alegre)	14
+Buenos Aires (Cayma)	Cono Norte (Cerro Colorado)	12
+Zamacola (Cerro Colorado)	Aeropuerto Rodriguez Ballon (Cerro Colorado)	8
+Zamacola (Cerro Colorado)	Rio Seco (Cerro Colorado)	7
+Zamacola (Cerro Colorado)	Cono Norte (Cerro Colorado)	11
+Rio Seco (Cerro Colorado)	Puente Fernandini (Sachaca)	12
+Rio Seco (Cerro Colorado)	Congata (Uchumayo)	18
+Cono Norte (Cerro Colorado)	Ciudad de Dios (Yura)	16
+Parque Roosevelt (Alto Selva Alegre)	Av. Obrera (Alto Selva Alegre)	7
+Parque Roosevelt (Alto Selva Alegre)	Plaza Mayta Capac (Miraflores)	8
+Av. Obrera (Alto Selva Alegre)	Feria El Altiplano (Miraflores)	9
+Av. Goyeneche (Cercado)	Plaza Mayta Capac (Miraflores)	7
+Av. Goyeneche (Cercado)	Plaza Umachiri (Mariano Melgar)	7
+Plaza Mayta Capac (Miraflores)	Feria El Altiplano (Miraflores)	6
+Plaza Mayta Capac (Miraflores)	Plaza Umachiri (Mariano Melgar)	8
+Feria El Altiplano (Miraflores)	Av. Jesus (Mariano Melgar)	9
+Plaza Umachiri (Mariano Melgar)	Av. Jesus (Mariano Melgar)	7
+Plaza Umachiri (Mariano Melgar)	UNSA - Av. Independencia (Cercado)	8
+Av. Jesus (Mariano Melgar)	Plaza de Paucarpata (Paucarpata)	8
+Av. Jesus (Mariano Melgar)	Ciudad Blanca (Paucarpata)	10
+Av. Jesus (Mariano Melgar)	Plaza de Chiguata (Chiguata)	28
+Estadio Melgar (Cercado)	UNSA - Av. Independencia (Cercado)	5
+Estadio Melgar (Cercado)	Av. Dolores (JLByR)	9
+UNSA - Av. Independencia (Cercado)	Parque Lambramani (JLByR)	6
+UNSA - Av. Independencia (Cercado)	Mall Aventura Porongoche (Paucarpata)	11
+Parque Lambramani (JLByR)	Mall Aventura Porongoche (Paucarpata)	5
+Parque Lambramani (JLByR)	Av. Dolores (JLByR)	6
+Parque Lambramani (JLByR)	Plataforma Avelino Caceres (JLByR)	7
+Av. Dolores (JLByR)	Ovalo La Apacheta (JLByR)	7
+Av. Dolores (JLByR)	Plataforma Avelino Caceres (JLByR)	8
+Plataforma Avelino Caceres (JLByR)	Terminal Terrestre (Cercado)	5
+Plataforma Avelino Caceres (JLByR)	Ovalo La Apacheta (JLByR)	6
+Plataforma Avelino Caceres (JLByR)	Plaza de Hunter (Hunter)	9
+Terminal Terrestre (Cercado)	Plaza de Hunter (Hunter)	10
+Terminal Terrestre (Cercado)	Av. Paisajista (Hunter)	12
+Mall Aventura Porongoche (Paucarpata)	Plaza de Paucarpata (Paucarpata)	8
+Mall Aventura Porongoche (Paucarpata)	Ovalo La Apacheta (JLByR)	9
+Plaza de Paucarpata (Paucarpata)	Ciudad Blanca (Paucarpata)	7
+Plaza de Paucarpata (Paucarpata)	Miguel Grau (Paucarpata)	9
+Plaza de Paucarpata (Paucarpata)	Plaza de Sabandia (Sabandia)	12
+Ciudad Blanca (Paucarpata)	Plaza de Chiguata (Chiguata)	22
+Ovalo La Apacheta (JLByR)	Lara (Socabaya)	8
+Ovalo La Apacheta (JLByR)	Plaza de Sabandia (Sabandia)	13
+Plaza de Hunter (Hunter)	Av. Paisajista (Hunter)	6
+Plaza de Hunter (Hunter)	Plaza de Sachaca (Sachaca)	10
+Plaza de Hunter (Hunter)	Plaza de Socabaya (Socabaya)	11
+Av. Paisajista (Hunter)	Plaza de Tiabaya (Tiabaya)	11
+Av. Paisajista (Hunter)	Plaza de Socabaya (Socabaya)	9
+Puente Fernandini (Sachaca)	Plaza de Sachaca (Sachaca)	7
+Plaza de Sachaca (Sachaca)	Plaza de Tiabaya (Tiabaya)	10
+Plaza de Tiabaya (Tiabaya)	Congata (Uchumayo)	14
+Plaza de Socabaya (Socabaya)	Lara (Socabaya)	6
+Plaza de Socabaya (Socabaya)	Horacio Zeballos (Socabaya)	12
+Lara (Socabaya)	Plaza de Sabandia (Sabandia)	9
+Lara (Socabaya)	Plaza de Characato (Characato)	11
+Plaza de Sabandia (Sabandia)	Plaza de Characato (Characato)	8
+Plaza de Characato (Characato)	Horacio Zeballos (Socabaya)	9
+Plaza de Characato (Characato)	Plaza de Mollebaya (Mollebaya)	12
+Plaza de Characato (Characato)	Plaza de Quequena (Quequena)	18
+Plaza de Mollebaya (Mollebaya)	Plaza de Quequena (Quequena)	10
+Plaza de Quequena (Quequena)	Plaza de Yarabamba (Yarabamba)	12
